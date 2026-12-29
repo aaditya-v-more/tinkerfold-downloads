@@ -1,0 +1,17 @@
+# GitHub's machine fetches what files.txt lists from tinkerfold.com and puts it into the releases (copy.sh).
+name: Copy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: copy
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - run: git clone -q --depth 1 "https://github.com/$GITHUB_REPOSITORY" . && bash copy.sh
