@@ -1,3 +1,7 @@
+320f2d16574d7c3e0fffe66d0fe8c3c72300cd03f849e0b59791570e3950109b 95690662 toldit-2.7.1 https://tinkerfold.com/download/toldit/2.7.1/ToldIt-2.7.1-portable.exe
+9ddef6c25cb11ce33133d2b08a7ee24003b37240e28ca4db20704e6fc8acb404 69139108 toldit-2.7.1 https://tinkerfold.com/download/toldit/2.7.1/ToldIt-2.7.1-setup.exe
+a6f34f4da6189775ea5c784f92fc828cf94905fc8873726276ff9167d21ae633 93542086 toldit-2.7.1 https://tinkerfold.com/download/toldit/2.7.1/ToldIt-2.7.1-win-x64.zip
+107fbf4e19f008a4ab72fc2545167c8c9a74b32fe3c4bf57a36e324a1903b6cf 27911694 toldit-2.7.1 https://tinkerfold.com/download/toldit/2.7.1/ToldIt.zip
 9d624a299e42552e19d56d235fb9d33e4553aba8c1aa587643546e89377978df 2571589 handspan-0.3.0 https://tinkerfold.com/download/handspan/0.3.0/Handspan-0.3.0-android.apk
 06a617b31c2855fe549dedc2a3117cff066eb07f6cdcee1b8f24019f148ce6d9 161716725 handspan-0.4.0 https://tinkerfold.com/download/handspan/0.4.0/Handspan-0.4.0-win-x64.exe
 25839903154cd1ba36f403b95e546e50a0053eb9ffb590feda0c06cb7b5d5c26 64364326 handspan-0.4.0 https://tinkerfold.com/download/handspan/0.4.0/Handspan-0.4.0-win-x64.zip
