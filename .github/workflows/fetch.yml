@@ -1,0 +1,19 @@
+# Downloads the given addresses of tinkerfold.com whole, some times in a row, and lists what came (fetch.sh).
+name: Fetch
+on:
+  workflow_dispatch:
+    inputs:
+      addresses: { description: 'Addresses, with spaces between them', required: true }
+      rounds: { description: 'How often each is downloaded', default: '1' }
+permissions:
+  contents: read
+concurrency: fetch
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ADDRESSES: ${{ inputs.addresses }}
+      ROUNDS: ${{ inputs.rounds }}
+    steps:
+      - run: git clone -q --depth 1 "https://github.com/$GITHUB_REPOSITORY" . && bash fetch.sh "$ROUNDS" <<< "$ADDRESSES"
