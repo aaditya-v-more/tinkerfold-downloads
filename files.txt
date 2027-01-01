@@ -7,6 +7,10 @@ a6f34f4da6189775ea5c784f92fc828cf94905fc8873726276ff9167d21ae633 93542086 toldit
 25839903154cd1ba36f403b95e546e50a0053eb9ffb590feda0c06cb7b5d5c26 64364326 handspan-0.4.0 https://tinkerfold.com/download/handspan/0.4.0/Handspan-0.4.0-win-x64.zip
 06a617b31c2855fe549dedc2a3117cff066eb07f6cdcee1b8f24019f148ce6d9 161716725 handspan-0.4.0 https://tinkerfold.com/download/handspan/0.4.0/HandspanSetup-0.4.0-win-x64.exe
 792b26270fddda966602681d5e91b6290ee2c036f32f9b2a8b7dc6d22d840b1a 6327163 handspan-0.4.1 https://tinkerfold.com/download/handspan/0.4.1/Handspan-0.4.1-mac.zip
+e80d1da1fd81316bad5805ede0a42ccca44b64a315e9b61e46c4d15c668f2862 6375908 handspan-0.4.3 https://tinkerfold.com/download/handspan/0.4.3/Handspan-0.4.3-mac.zip
+d5a956ff55e8af2f7472289fafe4c1a2476f501469f8991b832ebfcec27ae9fe 161729013 handspan-0.4.3 https://tinkerfold.com/download/handspan/0.4.3/Handspan-0.4.3-win-x64.exe
+f081d45f8886ebba70fa85292181f960f6a34390392bd59105be76a61d19a00c 64371238 handspan-0.4.3 https://tinkerfold.com/download/handspan/0.4.3/Handspan-0.4.3-win-x64.zip
+d5a956ff55e8af2f7472289fafe4c1a2476f501469f8991b832ebfcec27ae9fe 161729013 handspan-0.4.3 https://tinkerfold.com/download/handspan/0.4.3/HandspanSetup-0.4.3-win-x64.exe
 eaea75c5645ada89121030913a5b6004c62495004ebeaf637bedfb3709256f73 12692379 lingveil-0.2.8 https://tinkerfold.com/download/lingveil/0.2.8/Lingveil-0.2.8-mac.zip
 8962ff6af2932858ffa5eb75355148ca1c5f9bbddb63f848aa37d2bfa48b5c08 119551195 lingveil-0.2.8 https://tinkerfold.com/download/lingveil/0.2.8/Lingveil-0.2.8-windows-portable.exe
 f1eace5b49d2c08a9eed576dce1eeb4afc6d5b39eff278e334eab839e42032a4 119551195 lingveil-0.2.8 https://tinkerfold.com/download/lingveil/0.2.8/Lingveil-0.2.8-windows-setup.exe
